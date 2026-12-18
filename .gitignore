@@ -17,5 +17,7 @@ bin
 
 ===== Excluded Black Duck Locations =====
 idir/
+.bridge/
 .codesight
+.venv
 
