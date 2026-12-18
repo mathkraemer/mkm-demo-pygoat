@@ -1,10 +1,11 @@
 
 analyze:
   checkers:
-    cra: false
+    cra: true
 
 commit:
   connect:
+    project: PyGoat
     stream: python-demo-pygoat
-    url: https://bd-27140:2691
+    url: http://connect:6080
     on-new-cert: trust
